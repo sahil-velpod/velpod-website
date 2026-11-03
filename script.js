@@ -1,26 +1,36 @@
 // Navbar scroll effect
 const navbar = document.getElementById('navbar');
 
-window.addEventListener('scroll', () => {
-  if (window.scrollY > 0) {
-    navbar.classList.add('scrolled');
-  } else {
-    navbar.classList.remove('scrolled');
-  }
+function updateNavbar() {
+  navbar.classList.toggle('scrolled', window.scrollY > 0);
+}
+
+window.addEventListener('scroll', updateNavbar, { passive: true });
+updateNavbar();
+
+// Mobile menu
+const navToggle = document.getElementById('nav-toggle');
+const navMenu = document.getElementById('nav-menu');
+
+function setMenuOpen(open) {
+  navMenu.classList.toggle('open', open);
+  navToggle.setAttribute('aria-expanded', String(open));
+  navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+}
+
+navToggle.addEventListener('click', () => {
+  setMenuOpen(!navMenu.classList.contains('open'));
 });
 
-// Smooth scroll for anchor links
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', function(e) {
-    e.preventDefault();
-    const target = document.querySelector(this.getAttribute('href'));
-    if (target) {
-      target.scrollIntoView({
-        behavior: 'smooth',
-        block: 'start'
-      });
-    }
-  });
+navMenu.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => setMenuOpen(false));
+});
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && navMenu.classList.contains('open')) {
+    setMenuOpen(false);
+    navToggle.focus();
+  }
 });
 
 // Intersection Observer for scroll animations
@@ -38,34 +48,8 @@ const observer = new IntersectionObserver(function(entries) {
   });
 }, observerOptions);
 
-// Observe all reveal elements
+// Added here rather than in the HTML so content stays visible without JavaScript
 document.querySelectorAll('.problem-card, .focus-card, .vision-content, .about-content, .ai-era-content').forEach(el => {
+  el.classList.add('reveal');
   observer.observe(el);
-});
-
-// Infrastructure diagram animation on hover
-const infraDiagram = document.querySelector('.infrastructure-diagram');
-if (infraDiagram) {
-  infraDiagram.addEventListener('mouseenter', function() {
-    const nodes = this.querySelectorAll('.node');
-    nodes.forEach((node, index) => {
-      node.style.animation = `scaleIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) ${index * 0.1}s both`;
-    });
-  });
-}
-
-// Add staggered animation to cards on page load
-window.addEventListener('load', () => {
-  const cards = document.querySelectorAll('.problem-card, .focus-card');
-  cards.forEach((card, index) => {
-    // Animation already applied via CSS, just ensure visibility
-  });
-});
-
-// Mobile menu toggle (if needed for mobile nav)
-const navLinks = document.querySelectorAll('.nav-link');
-navLinks.forEach(link => {
-  link.addEventListener('click', () => {
-    // Smooth transition handled by CSS
-  });
 });

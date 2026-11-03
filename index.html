@@ -31,7 +31,12 @@
         <img class="logo-icon" src="favicon.png" alt="Velpod" width="32" height="32">
         <span>Velpod</span>
       </a>
-      <div class="navbar-links">
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="navbar-links" id="nav-menu">
         <a href="#about" class="nav-link">About</a>
         <a href="#vision" class="nav-link">Vision</a>
         <a href="#contact" class="nav-link">Contact</a>
@@ -51,7 +56,7 @@
       </div>
     </div>
     <div class="hero-diagram">
-      <svg class="infrastructure-diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+      <svg class="infrastructure-diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Diagram of an API service connected through a database, cache and worker to monitoring">
         <!-- Animated connections -->
         <g class="diagram-lines">
           <line class="diagram-line" x1="200" y1="50" x2="100" y2="150" stroke="#2563EB" stroke-width="2"/>
