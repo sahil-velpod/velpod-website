@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="77 68 1098 1098" role="img" aria-label="Velpod">
+  <defs>
+    <linearGradient id="velpod-tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0091FD"/>
+      <stop offset="1" stop-color="#002AED"/>
+    </linearGradient>
+  </defs>
+  <rect x="77" y="71" width="1098" height="1092" rx="185" fill="url(#velpod-tile)"/>
+  <path fill="#FFFFFF" d="M210 420H335L472 646L543 538H657L491 790Q480 808 466 808Q452 808 441 790Z"/>
+  <path fill="#FFFFFF" d="M562 513L610 441Q624 420 652 420H955C1025 420 1062 470 1062 522C1062 600 990 678 900 678H734L650 806H533L665 603Q679 582 702 582H893C925 582 946 550 946 530C946 519 938 513 928 513Z"/>
+</svg>
