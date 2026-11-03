@@ -659,6 +659,31 @@ a:hover {
   font-size: 1rem;
 }
 
+/* 404 Page */
+.not-found {
+  min-height: calc(100vh - 70px);
+  margin-top: 70px;
+  padding: 4rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.not-found-code {
+  color: var(--color-link);
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}
+
+.not-found .hero-buttons {
+  justify-content: center;
+  margin-top: 1rem;
+}
+
 /* Footer */
 .footer {
   background-color: var(--bg-primary);
