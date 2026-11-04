@@ -647,6 +647,60 @@ a:hover {
   font-size: 0.9rem;
 }
 
+/* Legal and Contact Pages */
+.legal {
+  max-width: 760px;
+  margin: 70px auto 0;
+  padding: 4rem 1.5rem;
+}
+
+.legal h1 {
+  margin-bottom: 1rem;
+  font-size: 2.5rem;
+}
+
+.legal h2 {
+  margin: 2.5rem 0 0.75rem;
+  font-size: 1.35rem;
+}
+
+.legal p,
+.legal li {
+  color: var(--text-secondary);
+}
+
+.legal p {
+  margin-bottom: 1rem;
+}
+
+.legal ul {
+  margin: 0 0 1rem 1.25rem;
+}
+
+.legal li {
+  margin-bottom: 0.5rem;
+}
+
+.legal strong {
+  color: var(--text-primary);
+}
+
+.legal a:not(.button) {
+  color: var(--color-link);
+}
+
+.legal .placeholder {
+  display: inline-block;
+}
+
+.legal-updated {
+  font-size: 0.9rem;
+}
+
+.legal-details {
+  margin-top: 3rem;
+}
+
 /* 404 Page */
 .not-found {
   min-height: calc(100vh - 70px);
