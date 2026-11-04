@@ -600,6 +600,11 @@ a:hover {
   font-size: 0.95rem;
 }
 
+.team-bio {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
 .team-links {
   display: flex;
   flex-wrap: wrap;
