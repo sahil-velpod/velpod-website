@@ -547,8 +547,18 @@ a:hover {
   text-align: center;
 }
 
+.about-page {
+  margin-top: 70px;
+}
+
+.about-page h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0;
+}
+
 .about-heading {
   margin: 3.5rem 0 1.5rem;
+  font-size: 1.25rem;
   text-align: center;
 }
 
@@ -590,7 +600,7 @@ a:hover {
   border-radius: 50%;
 }
 
-.team-card h4 {
+.team-card h3 {
   font-size: 1.15rem;
 }
 
@@ -699,6 +709,18 @@ a:hover {
 
 .legal-details {
   margin-top: 3rem;
+}
+
+/* Homepage company disclosure */
+.footer-legal {
+  margin-bottom: 0.75rem;
+  font-size: 0.8rem;
+}
+
+.footer-legal .placeholder {
+  display: inline-block;
+  padding: 0 0.375rem;
+  font-size: 0.8rem;
 }
 
 /* 404 Page */
