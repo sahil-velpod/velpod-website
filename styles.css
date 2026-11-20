@@ -723,6 +723,26 @@ a:hover {
   font-size: 0.8rem;
 }
 
+/* Request Access Page */
+.form-embed {
+  margin-top: 2rem;
+  overflow: hidden;
+  background-color: #FFFFFF;
+  border-radius: 0.75rem;
+}
+
+.form-embed iframe {
+  display: block;
+  width: 100%;
+  height: 1150px;
+  border: 0;
+}
+
+.form-fallback {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
 /* 404 Page */
 .not-found {
   min-height: calc(100vh - 70px);
@@ -923,6 +943,10 @@ a:hover {
   .company-details {
     grid-template-columns: 1fr;
     gap: 1.5rem;
+  }
+
+  .form-embed iframe {
+    height: 1300px;
   }
 
   .hero-buttons {
