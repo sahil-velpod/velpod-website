@@ -49,7 +49,7 @@ const observer = new IntersectionObserver(function(entries) {
 }, observerOptions);
 
 // Added here rather than in the HTML so content stays visible without JavaScript
-document.querySelectorAll('.step, .shot, .audience-card, .price-card, .roadmap-item, .about-content, .team-card, .company-details').forEach(el => {
+document.querySelectorAll('.step, .demo-video, .audience-card, .price-card, .roadmap-item, .about-content, .team-card, .company-details').forEach(el => {
   el.classList.add('reveal');
   observer.observe(el);
 });
