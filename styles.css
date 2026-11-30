@@ -600,6 +600,10 @@ a:hover {
   border-radius: 50%;
 }
 
+img.team-photo {
+  object-fit: cover;
+}
+
 .team-card h3 {
   font-size: 1.15rem;
 }
