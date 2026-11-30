@@ -407,14 +407,12 @@ a:hover {
 }
 
 .step:nth-child(2),
-.shot:nth-child(2),
 .audience-card:nth-child(2),
 .roadmap-item:nth-child(2) {
   animation-delay: 0.1s;
 }
 
 .step:nth-child(3),
-.shot:nth-child(3),
 .roadmap-item:nth-child(3) {
   animation-delay: 0.2s;
 }
@@ -445,18 +443,16 @@ a:hover {
   margin-bottom: 0;
 }
 
-.shots {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2rem;
-  margin-top: 4rem;
+.demo-video {
+  max-width: 800px;
+  margin: 4rem auto 0;
 }
 
-.shot-placeholder {
+.video-placeholder {
   display: flex;
   align-items: center;
   justify-content: center;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: 16 / 9;
   padding: 1rem;
   color: var(--text-secondary);
   font-size: 0.9rem;
@@ -464,13 +460,6 @@ a:hover {
   background-color: var(--bg-primary);
   border: 1px dashed var(--text-secondary);
   border-radius: 0.75rem;
-}
-
-.shot figcaption {
-  margin-top: 0.75rem;
-  color: var(--text-secondary);
-  font-size: 0.9rem;
-  text-align: center;
 }
 
 /* Audience Section */
@@ -922,13 +911,12 @@ img.team-photo {
   }
 
   .steps,
-  .shots,
   .audience-grid,
   .roadmap-list {
     grid-template-columns: 1fr;
   }
 
-  .shots {
+  .demo-video {
     margin-top: 2.5rem;
   }
 
